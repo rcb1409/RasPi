@@ -1,0 +1,28 @@
+run:
+  sample_rate_hz: 4.0
+  run_id_prefix: "coating"
+
+process:
+  target_temp_c: 200.0
+  deposition_rate_angstrom_s: 2.5
+  durations:
+    standby:    5
+    pump_down:  30
+    preheat:    20
+    deposition: 60
+    cooldown:   15
+    vent:       10
+
+gpio:
+  spi_bus:    0
+  spi_device: 0
+  channels:
+    temperature: 0
+    pressure:    1
+    thickness:   2
+    flow:        3
+
+output:
+  log_dir: "logs"
+  jsonl: true
+  csv:   true

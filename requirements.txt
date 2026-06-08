@@ -1,0 +1,6 @@
+# Runtime dependencies (pure stdlib except PyYAML)
+PyYAML>=6.0
+
+# On real Raspberry Pi hardware, replace gpio_sim/ with:
+#   RPi.GPIO>=0.7.1
+#   spidev>=3.5
